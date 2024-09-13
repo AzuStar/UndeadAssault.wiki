@@ -30,6 +30,8 @@ DAMAGE_REDUCION = 0
 DAMAGE_AMPLIFIER = 1
 ```
 
+When player health reaches 0, they die and all of their progress in the current run is reset.
+
 ## Enemies
 
 Enemies will become aggro when player enters their current room.
