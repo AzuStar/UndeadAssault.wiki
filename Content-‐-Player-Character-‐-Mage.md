@@ -8,7 +8,7 @@ Secondary Ability
 
 Spawns a zone where meteorite will land dealing 500% damage.
 
-CD: 5 sec
+CD: 8 sec
 
 Passive - STATS
 
