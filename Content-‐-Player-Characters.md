@@ -1,3 +1,5 @@
+## Mage
+
 Primary Ability
 
 Deals 100% damage to the target.
