@@ -46,8 +46,30 @@ Enemies without aggro are untargetable and unkillable.
 
 Each room has preplaced spawn points where enemies can spawn.
 
-Enemies that spawn select a random spawn point where they can spawn, no restriction whenever enemy spawns at the same spawn point.
-
-
+Enemies that spawn select a random spawn point inside a room where they can spawn, no restriction whenever enemy spawns at the same spawn point.
 
 ## Room
+
+Room has 25% chance to spawn a healing potion at the centre of the room which restores 30% max hp.
+
+## Floors
+
+To complete a floor player needs to reach a portal, portal is always available to use, even when some enemies are still alive.
+
+Upon completing a floor, player is given a choice of 3 perks.
+
+Player can select one of those perks to keep as a permanent improvement for the current run.
+
+Every 5 floors, there is a boss fight floor, where player has to defeat a powerful boss to progress further.
+
+Boss floor only has a single room.
+
+Boss floor's portals cannot be activated and are not visible unless the boss has been defeated.
+
+Upon completing a floor, a random floor is selected as a new level, but not the one player just completed.
+
+## Extra features
+
+Perks are characters' class specific.
+
+Before the boss room, there is a guaranteed room once where player will be able to visit secret room to gain extra chest containing a random perk. The secret room will unlock when all of the enemies on the entire floor are dead.
