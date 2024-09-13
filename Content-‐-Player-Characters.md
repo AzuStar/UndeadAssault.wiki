@@ -26,22 +26,22 @@ Passive - STATS
 
 ![image](https://github.com/user-attachments/assets/8443ffbd-cb25-4ca2-a771-7f88a33964bf)
 
-
 Primary Ability
 
-Swings his big huge sword
+Shoots an arrow in the direction of the mouse that deals 75% damage.
 
 CD: 1.25 sec
 
 Secondary Ability
 
-Spawns a zone where meteorite will land dealing 600% damage.
+Shoots a pinning shot in the direction of the mouse that knockbacks enemy dealing 250% damage, if enemy collides with a wall, they are stunned for 2 seconds.
 
-CD: 10 sec
+CD: 8 sec
 
 Passive - STATS
 
 ```
-+ 5% ATTACK
-+ 50% HEALTH
++ 10% ATTACK
++ 20% MOVEMENT_SPEED
++ +25% PRIMARY_CDR
 ```
