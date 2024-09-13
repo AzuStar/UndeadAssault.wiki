@@ -15,6 +15,7 @@ CD: 8 sec
 Passive - STATS
 
 ```
-+ 10% ATTACK
-
++ 20% ATTACK
++ 5% MOVEMENT_SPEED
++ 10% HEALTH
 ```
