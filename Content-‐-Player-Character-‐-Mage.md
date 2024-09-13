@@ -1,6 +1,7 @@
 Primary Ability
 
 Deals 100% damage to the target.
+
 CD: 1.25 sec
 
 Secondary Ability
