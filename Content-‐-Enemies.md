@@ -19,7 +19,7 @@ MOVEMENT_SPEED = 7
 
 ## Skeleton Archer
 
-![image](https://github.com/user-attachments/assets/1036d734-1c33-4244-b3d0-f9b33c2497a4)
+![image](https://github.com/user-attachments/assets/385bb427-b21c-4d75-977f-0abed2a23813)
 
 Basic attack deals 100% damage.
 
@@ -37,7 +37,7 @@ MOVEMENT_SPEED = 10
 
 ## Skeleton Summoner
 
-![image](https://github.com/user-attachments/assets/e988770a-2916-4f3a-9148-13f27c308826)
+![image](https://github.com/user-attachments/assets/5405494a-b1d2-4cc6-9c40-ba244ea0161b)
 
 Basic attack deals 100% damage.
 
@@ -55,7 +55,7 @@ MOVEMENT_SPEED = 8
 
 ## Skeleton Warlock
 
-![image](https://github.com/user-attachments/assets/53bb98a0-5d9a-4cf1-b8ad-9686df29677d)
+![image](https://github.com/user-attachments/assets/60422c4a-a425-4e7b-8363-c46eeaf187dc)
 
 Basic attack deals 100% damage.
 
@@ -74,7 +74,7 @@ MOVEMENT_SPEED = 6
 
 ## Skeleton
 
-![image](https://github.com/user-attachments/assets/55ef2ee7-f28d-4009-bdca-ba76fd36e708)
+![image](https://github.com/user-attachments/assets/1d643301-141a-41d6-b954-55829731d5d4)
 
 Basic attack deals 100% damage.
 
